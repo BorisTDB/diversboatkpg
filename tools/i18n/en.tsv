@@ -60,7 +60,7 @@ da45f144	Blue water	index.html
 b207a810	A swirling tornado of barracuda closing overhead at Sail Rock.	index.html
 5597f6c3	Healthy hard-coral bommies with clouds of small reef fish at Koh Ma.	index.html
 ea6069aa	Four batfish swimming through a column of divers' bubbles in blue water.	index.html
-b0a1de6c	Snorkellers at the surface above a whale shark and a passing bait ball.	index.html
+b02fb000	Sail Rock seen from above, with dive boats moored around it in open sea.	index.html
 95d025d9	Open water	index.html
 cd8b4c6b	A whale shark swimming beneath a group of divers at Sail Rock.	index.html
 aa5425f6	Deep zone	index.html
@@ -351,6 +351,7 @@ d185c74d	Two divers swimming head-on into a dense wall of trevally.	experiences.
 48e1c933	A tornado of barracuda spiralling overhead at Sail Rock.	experiences.html
 a5d51f6a	Two Try Dive students on the descent line in clear blue water, both making the OK sign.	experiences.html
 1f25c296	Two divers swimming side by side through blue water, bubbles rising.	experiences.html
+b0a1de6c	Snorkellers at the surface above a whale shark and a passing bait ball.	experiences.html
 91309c3e	/ Experiences	experiences.html
 8fb03bb8	in Koh Phangan	experiences.html
 cf070af2	Dive with a licence, or take your very first breath underwater. Daily trips to Sail Rock from Chaloklum, on our own boat. Every trip includes your SSI instructor or guide, full equipment, a hot lunch, fruit and drinks. Underwater camera rental is 600฿, or have your instructor film your dive for 800฿.	experiences.html
@@ -799,7 +800,6 @@ e83c5382	next courses	ssi-open-water-course.html
 918a8a0d	Manager and lead instructor, SSI Instructor	sail-rock-diving-guide.html
 bc374a9b	Everything about diving Sail Rock (Hin Bai), the best dive site in the Gulf of Thailand: 5–40 m, The Chimney swim-through, barracuda, batfish and whale sharks, visibility month by month, and how to get there from Chaloklum, Koh Phangan.	sail-rock-diving-guide.html
 9797432d	Sail Rock Diving Guide — Depths, Seasons, Whale Sharks &amp; The Chimney | Koh Phangan	sail-rock-diving-guide.html
-b02fb000	Sail Rock seen from above, with dive boats moored around it in open sea.	sail-rock-diving-guide.html
 62ded8f3	A diver waving beside the entrance of The Chimney at Sail Rock.	sail-rock-diving-guide.html
 19d094f3	The top opening of The Chimney at 6 metres.	sail-rock-diving-guide.html
 2b125de3	Looking out through the window in the wall of The Chimney.	sail-rock-diving-guide.html
@@ -902,7 +902,6 @@ a0c80673	Whale Sharks in Koh Phangan — Season, Sail Rock and How to See Them	w
 5d0a4a91	A whale shark swimming just below the surface with small fish around it.	whale-sharks-koh-phangan.html
 1246be2d	A whale shark swimming past divers at Sail Rock.	whale-sharks-koh-phangan.html
 1062dc7a	A diver in a pink mask waving over the reef.	whale-sharks-koh-phangan.html
-adb0878b	A snorkeller at the surface above a whale shark.	whale-sharks-koh-phangan.html
 21912b6d	Divers watching a whale shark from a respectful distance.	whale-sharks-koh-phangan.html
 f7521203	/ Whale sharks	whale-sharks-koh-phangan.html
 a61a0b95	The biggest fish in the sea visits Sail Rock, an hour by boat from our pier in Chaloklum. Here is when they come, why they come, and how to give yourself the best chance of sharing the water with one.	whale-sharks-koh-phangan.html
@@ -1248,7 +1247,7 @@ f8a28b9a	40 logged dives to start	ssi-divemaster-course.html
 2aee9174	No Advanced yet? We offer the Deep, Night and Navigation specialties together for 18,500฿. We recommend them over the Advanced: as a divemaster you cannot guide divers deeper than your own certification allows, and navigation is one of the most important skills a guide has.	ssi-divemaster-course.html
 dd3d3a25	After the course	ssi-divemaster-course.html
 347471ec	Working with us	ssi-divemaster-course.html
-48c1aa87	Good divemasters can stay on and work with us. Lily finished the Divemaster with us in 2026 and now guides on our boat.	ssi-divemaster-course.html
+75a774a5	Good divemasters can stay on and work with us. Lily finished the Divemaster with us in 2026 and guided on our boat for six months afterwards.	ssi-divemaster-course.html
 02c9ae4b	About equipment: it is best to have your own full set by the end of the course, because you will need it to work. We know it is expensive, so we lend gear during the course and help you find good second-hand equipment.	ssi-divemaster-course.html
 92e1fc02	What our divemasters say	ssi-divemaster-course.html
 1bd04a31	Arsh P.	ssi-divemaster-course.html
@@ -1267,7 +1266,7 @@ a165f740	Do I need my own equipment?	ssi-divemaster-course.html
 9d421b65	A mask and a dive computer from the first day. We lend the rest during the course and help you find good second-hand gear, but ideally you should have your own full set by the end, when you start working.	ssi-divemaster-course.html
 f590d568	Boris, our manager and lead instructor, teaches every Divemaster course himself. He has been a dive professional since 2015, an instructor since 2022, and has more than 5,000 dives.	ssi-divemaster-course.html
 a04484d1	Can I work with you after the course?	ssi-divemaster-course.html
-243520ce	Yes, it is possible. Our divemasters can stay on and work with us — Lily, who certified in 2026, is guiding on our boat now.	ssi-divemaster-course.html
+b4a59c42	Yes, it is possible. Our divemasters can stay on and work with us — Lily, who certified in 2026, guided on our boat for six months afterwards.	ssi-divemaster-course.html
 560e89b7	Do you help with accommodation?	ssi-divemaster-course.html
 413bbd82	Yes. We help you find somewhere to stay for the month.	ssi-divemaster-course.html
 0bdd1f8d	Thinking about	ssi-divemaster-course.html
@@ -1478,6 +1477,7 @@ b3e01efc	Two cuttlefish hovering over the sand.	marine-life-koh-phangan.html
 670fc2d0	A crocodilefish camouflaged on the sandy bottom.	marine-life-koh-phangan.html
 dc90e194	A young striped leopard shark resting on the sand.	marine-life-koh-phangan.html
 edd94f1d	A hermit crab walking across the sand with its shell.	marine-life-koh-phangan.html
+adb0878b	A snorkeller at the surface above a whale shark.	marine-life-koh-phangan.html
 f9d288ab	A stonefish on the bottom, looking exactly like a lumpy rock.	marine-life-koh-phangan.html
 b65bcc61	/ Marine life	marine-life-koh-phangan.html
 41e923d7	of Koh Phangan	marine-life-koh-phangan.html
