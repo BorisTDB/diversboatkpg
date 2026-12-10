@@ -228,7 +228,7 @@ client's own words, lightly edited for tone.
 section holds real Google reviews, copied by hand from the
 [Google Maps listing](https://maps.app.goo.gl/bEEDKP3wQrKL8BUb9). They don't
 update themselves — refresh the cards, the 5.0 rating and the review count
-(354) in `index.html` from time to time.
+(383) in `index.html` from time to time.
 
 ---
 
